@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noor | Interactive 3D Islamic Experience</title>
+  <meta name="description" content="A premium 3D web experience presenting authentic Quranic verses, Duas (Hisnul Muslim), and Hadiths with interactive particle systems, volumetric structures, and recitations.">
+  
+  <!-- Styling Sheets -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- WebGL Background Canvas (Pointer Events disabled to fix click collisions!) -->
+  <canvas id="webgl-canvas" style="pointer-events: none;"></canvas>
+
+  <!-- Main HTML Content Overlay (Pointer Events explicitly enabled!) -->
+  <div class="app-container" style="pointer-events: auto;">
+
+    <!-- Navbar -->
+    <nav class="navbar">
+      <a href="#hero" class="nav-logo">NOOR</a>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#quran">Quran</a></li>
+        <li><a href="#explorer">Explorer</a></li>
+        <li><a href="#adhkar-portal">Adhkar</a></li>
+        <li><a href="#mulk-section">Surah Mulk</a></li>
+        <li><a href="#tasbih">Tasbih</a></li>
+        <li><a href="portal.html" style="color: var(--color-gold); font-weight: 700;">3D Portal 🌌</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="portal.html" class="hero-btn" style="padding: 0.6rem 1.5rem; font-size: 0.75rem; box-shadow: 0 0 15px rgba(255, 215, 0, 0.2); border: 1px solid var(--color-gold); background: rgba(255, 215, 0, 0.08); color: var(--color-gold);">
+          Enter 3D Portal 🌌
+        </a>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero">
+      <div class="hero-overlay-text">
+        <div class="hero-calligraphy">نُور</div>
+        <h1 class="hero-title">AL-NOOR</h1>
+        <p class="hero-tagline">
+          An immersive 3D spiritual journey. Drift through paths of golden light and explore authentic Quranic verses, Duas, and Hadiths crafted for modern reflection.
+        </p>
+        <a href="#quran" class="hero-btn">Begin Journey</a>
+        <a href="portal.html" class="hero-btn" style="background: rgba(255, 215, 0, 0.1); border: 1px solid var(--color-gold); color: var(--color-gold); box-shadow: 0 0 20px rgba(255, 215, 0, 0.15); margin-left: 1rem;">
+          Enter 3D Portal 🌌
+        </a>
+      </div>
+      <div class="scroll-indicator">
+        <span>Scroll to Explore</span>
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Quran Feature Section -->
+    <section id="quran" class="section">
+      <div class="section-header fade-in">
+        <span class="section-subtitle">The Holy Quran</span>
+        <h2 class="section-title">Divine Revelation</h2>
+      </div>
+
+      <div class="three-dimension-scroller">
+        <!-- Panel 1: Mosque Alignment -->
+        <div class="scroll-panel-3d">
+          <div class="panel-content-3d glass-panel fade-in">
+            <h3 class="panel-title-3d">The Light of Wisdom</h3>
+            <p class="panel-text-3d">
+              "Allah is the Light of the heavens and the earth." Every chapter contains timeless counsel, speaking directly to human nature, patience, and gratitude.
+            </p>
+            <a href="#explorer" class="panel-btn-3d">Read Verses</a>
+          </div>
+          <!-- Canvas Mosque Plate will float here in 3D -->
+          <div class="panel-spacer-3d"></div>
+        </div>
+
+        <!-- Panel 2: Kaaba Alignment -->
+        <div class="scroll-panel-3d">
+          <div class="panel-content-3d glass-panel fade-in">
+            <h3 class="panel-title-3d">Sacred Connection</h3>
+            <p class="panel-text-3d">
+              Facing the Kaaba, millions align their intentions daily, standing in complete equality, seeking mercy, and finding tranquility in remembrance.
+            </p>
+            <a href="#explorer" class="panel-btn-3d">Explore Duas</a>
+          </div>
+          <!-- Canvas Kaaba Plate will float here in 3D -->
+          <div class="panel-spacer-3d"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Noor Heart Companion Section -->
+    <section id="explorer" class="section">
+      <div class="section-header fade-in">
+        <span class="section-subtitle">Noor Heart Companion</span>
+        <h2 class="section-title">Spiritual Prescription Center</h2>
+      </div>
+
+      <div class="heart-container glass-panel fade-in">
+        <!-- Left side: Select state -->
+        <div class="heart-states-panel">
+          <h3 class="heart-panel-title">How does your heart feel today?</h3>
+          <p class="heart-panel-desc">Select your current spiritual or emotional state to receive a curated prescription from the Quran and Sunnah.</p>
+          
+          <div class="heart-states-grid">
+            <button class="heart-state-btn active" data-state="grief">
+              <span class="state-icon">😔</span>
+              <span class="state-name">Sadness & Grief</span>
+            </button>
+            <button class="heart-state-btn" data-state="anxiety">
+              <span class="state-icon">😰</span>
+              <span class="state-name">Anxiety & Worry</span>
+            </button>
+            <button class="heart-state-btn" data-state="weakFaith">
+              <span class="state-icon">📉</span>
+              <span class="state-name">Weak Faith / Sluggishness</span>
+            </button>
+            <button class="heart-state-btn" data-state="anger">
+              <span class="state-icon">😠</span>
+              <span class="state-name">Anger / Agitation</span>
+            </button>
+            <button class="heart-state-btn" data-state="gratitude">
+              <span class="state-icon">💖</span>
+              <span class="state-name">Gratitude & Joy</span>
+            </button>
+            <button class="heart-state-btn" data-state="confusion">
+              <span class="state-icon">🧭</span>
+              <span class="state-name">Confusion / Seeking Direction</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right side: Result Card -->
+        <div class="heart-prescription-panel" id="prescription-panel">
+          <!-- Will be rendered dynamically via JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Morning & Evening Adhkar Section -->
+    <section id="adhkar-portal" class="section">
+      <div class="section-header fade-in">
+        <span class="section-subtitle">Daily Remembrance</span>
+        <h2 class="section-title">Morning & Evening Adhkar</h2>
+      </div>
+      
+      <div class="adhkar-3d-wrapper fade-in">
+        <!-- 3D Flipping Card Container -->
+        <div id="adhkar-card-3d" class="adhkar-card-3d">
+          
+          <!-- Front: Morning Adhkar -->
+          <div class="adhkar-card-face adhkar-card-front glass-panel">
+            <div class="adhkar-card-header">
+              <h3>Morning Adhkar</h3>
+              <span class="adhkar-time-badge morning">Morning</span>
+            </div>
+            <div id="morning-adhkar-list" class="adhkar-list-scroll">
+              <!-- Rendered dynamically -->
+            </div>
+            <button class="adhkar-flip-btn" id="flip-to-evening">
+              Switch to Evening Adhkar
+              <svg style="width:16px; height:16px; margin-left: 8px;" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99"></path>
+              </svg>
+            </button>
+          </div>
+
+          <!-- Back: Evening Adhkar -->
+          <div class="adhkar-card-face adhkar-card-back glass-panel">
+            <div class="adhkar-card-header">
+              <h3>Evening Adhkar</h3>
+              <span class="adhkar-time-badge evening">Evening</span>
+            </div>
+            <div id="evening-adhkar-list" class="adhkar-list-scroll">
+              <!-- Rendered dynamically -->
+            </div>
+            <button class="adhkar-flip-btn" id="flip-to-morning">
+              Switch to Morning Adhkar
+              <svg style="width:16px; height:16px; margin-left: 8px;" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99"></path>
+              </svg>
+            </button>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- Surah Al-Mulk Reader Section -->
+    <section id="mulk-section" class="section">
+      <div class="section-header fade-in">
+        <span class="section-subtitle">Surah Al-Mulk</span>
+        <h2 class="section-title">The Sovereign Dominion</h2>
+      </div>
+      
+      <div class="mulk-container glass-panel fade-in">
+        <div class="mulk-header-panel">
+          <div class="mulk-intro-info">
+            <h3>سورة الملك</h3>
+            <p>Surah Al-Mulk (Chapter 67) - Full Recitation & Translation</p>
+            <span class="sunnah-badge">Sunnah: Read before sleeping for protection in the grave</span>
+          </div>
+          <div class="mulk-global-controls">
+            <button id="mulk-play-full" class="tasbih-btn" style="background: rgba(255, 215, 0, 0.15); border-color: var(--color-gold); color: var(--color-gold); display: flex; align-items: center; gap: 0.5rem;">
+              <svg style="width: 16px; height: 16px;" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.348a1.125 1.125 0 010 1.971l-11.54 6.347a1.125 1.125 0 01-1.667-.985V5.653z"></path>
+              </svg>
+              Play Full Audio
+            </button>
+          </div>
+        </div>
+
+        <!-- Scrollable Verses Container -->
+        <div id="mulk-verses-list" class="mulk-verses-list">
+          <!-- Verses will be loaded dynamically via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Tasbih Digital Counter Section -->
+    <section id="tasbih" class="section" style="padding-bottom: 12rem;">
+      <div class="section-header fade-in">
+        <span class="section-subtitle">Dhikr Remembrance</span>
+        <h2 class="section-title">Sacred Remembrance</h2>
+      </div>
+
+      <div class="tasbih-container glass-panel fade-in" style="padding: 4rem 3rem;">
+        
+        <!-- Tasbih Spherical counter -->
+        <div class="tasbih-interactive">
+          <div class="tasbih-sphere-outer">
+            <div id="tasbih-clicker" class="tasbih-sphere">
+              <span id="tasbih-count" class="tasbih-count">0</span>
+              <span class="tasbih-label">Click Sphere</span>
+            </div>
+          </div>
+          <div class="tasbih-controls">
+            <button id="tasbih-reset" class="tasbih-btn">Reset Count</button>
+          </div>
+        </div>
+
+        <!-- Dhikr Options -->
+        <div class="tasbih-dhikr-selection">
+          <h3 style="font-family: var(--font-title); color: var(--color-gold); font-size: 1.3rem; margin-bottom: 1.5rem; letter-spacing: 1px;">
+            Select Dhikr
+          </h3>
+          
+          <div class="dhikr-option active">
+            <div class="dhikr-arabic">سُبْحَانَ ٱللَّٰهِ</div>
+            <div class="dhikr-meaning">SubhanAllah</div>
+            <div class="dhikr-trans">Glory be to Allah</div>
+          </div>
+
+          <div class="dhikr-option">
+            <div class="dhikr-arabic">ٱلْحَمْدُ لِلَّٰهِ</div>
+            <div class="dhikr-meaning">Alhamdulillah</div>
+            <div class="dhikr-trans">Praise be to Allah</div>
+          </div>
+
+          <div class="dhikr-option">
+            <div class="dhikr-arabic">ٱللَّٰهُ أَكْبَرُ</div>
+            <div class="dhikr-meaning">Allahu Akbar</div>
+            <div class="dhikr-trans">Allah is the Greatest</div>
+          </div>
+
+          <div class="dhikr-option">
+            <div class="dhikr-arabic">أَسْتَغْفِرُ ٱللَّٰهَ</div>
+            <div class="dhikr-meaning">Astaghfirullah</div>
+            <div class="dhikr-trans">I seek forgiveness from Allah</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <div class="footer-logo">NOOR</div>
+      <p class="footer-text">
+        "He brings them out of darknesses into the light by His permission, and guides them to a straight path."<br>
+        <span style="color: var(--color-gold); font-weight: 600; font-size: 0.8rem; letter-spacing: 1.5px; text-transform: uppercase;">Surah Al-Ma'idah [5:16]</span>
+      </p>
+      <div class="footer-divider"></div>
+      <p class="footer-copy">&copy; 2026 NOOR 3D Islamic Platform. All Content Sourced from Authentic Classical Compilations.</p>
+    </footer>
+
+  </div> <!-- End app-container -->
+
+
+  <!-- Interactive Visual Configuration (Floating controls bottom right) -->
+  <div class="config-switcher">
+    <button class="config-btn active" data-type="crescent">Crescent Moon</button>
+    <button class="config-btn" data-type="mandala">3D Mandala</button>
+  </div>
+
+
+  <!-- Floating Bottom Player (Toast) -->
+  <div id="audio-toast" class="global-audio-toast">
+    <div class="toast-spin-disc"></div>
+    <div class="toast-info">
+      <span id="toast-title" class="toast-title">Ayah al-Kursi</span>
+      <span id="toast-sub" class="toast-subtitle">Surah Al-Baqarah [2:255]</span>
+    </div>
+    <button id="toast-close" class="toast-close" title="Stop Playback">
+      <svg style="width: 16px; height: 16px;" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+      </svg>
+    </button>
+  </div>
+
+
+  <!-- Light Modal (Card Explorer Details) -->
+  <div id="detail-modal" class="modal">
+    <div class="modal-content glass-panel">
+      <button id="modal-close" class="close-btn">
+        <svg style="width: 24px; height: 24px;" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+        </svg>
+      </button>
+      
+      <span id="modal-tag" class="modal-tag">Verse</span>
+      <h3 id="modal-title" class="modal-title">Title of the Card</h3>
+      
+      <div id="modal-arabic" class="modal-arabic">اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ</div>
+      
+      <div class="modal-section-label">Transliteration</div>
+      <p id="modal-translit" class="modal-transliteration">Allahu la ilaha illa huwal hayyul qayyum...</p>
+      
+      <div class="modal-section-label">Translation</div>
+      <p id="modal-translation" class="modal-translation">Allah! There is no deity except Him, the Ever-Living, the Sustainer...</p>
+      
+      <div id="modal-significance" class="modal-significance">
+        <!-- Significance and rewards parsed here -->
+      </div>
+      
+      <div class="modal-footer">
+        <div id="modal-ref" class="modal-ref">Surah Al-Baqarah 2:255</div>
+        
+        <button id="modal-audio-btn" class="modal-audio-btn">
+          <svg style="width: 14px; height: 14px;" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5.25 5.653c0-.856.917-1.398 1.667-.986l11.54 6.348a1.125 1.125 0 010 1.971l-11.54 6.347a1.125 1.125 0 01-1.667-.985V5.653z"></path>
+          </svg>
+          Listen Recitation
+        </button>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Floating 1-Tap Portal Entry Button -->
+  <a href="portal.html" class="floating-portal-btn" title="Enter 3D Sanctuary">
+    <span class="portal-btn-icon">🌌</span>
+    <span class="portal-btn-text">Enter 3D Portal</span>
+  </a>
+
+  <!-- Core Script Libraries via CDNs -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  
+  <!-- Local Javascript Files -->
+  <script src="database.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
