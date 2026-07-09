@@ -389,6 +389,12 @@ function enterSection(sectionId) {
   const sectionView = document.getElementById('section-view');
   sectionView.classList.remove('hidden');
 
+  // Auto-scroll to the top of the section so the cards are immediately visible
+  const overlay = document.querySelector('.portal-overlay');
+  if (overlay) {
+    overlay.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
   // Load Content Modules dynamically
   if (sectionId === 'adhkar') {
     loadAdhkarModule(contentArea);
