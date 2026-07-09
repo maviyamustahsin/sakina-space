@@ -2,7 +2,6 @@
   
   # ✨ Sakina Space ✨
   
-  *“Unquestionably, by the remembrance of Allah hearts are assured.” (Qur'an 13:28)*
   
   <br />
 
