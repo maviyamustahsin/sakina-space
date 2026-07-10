@@ -5,7 +5,7 @@ const islamicDatabase = {
       surah: "Al-Baqarah",
       number: "2:255",
       title: "Ayah al-Kursi (The Throne Verse)",
-      arabic: "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ",
+      arabic: "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ",
       transliteration: "Allāhu lā ilāha illā huwal-ḥayyul-qayyūm, lā ta'khudhuhū sinatuw-wa lā nawm, lahū mā fis-samāwāti wa mā fil-arḍ, man dhalladhī yashfa‘u ‘indahū illā bi-idhnih, ya‘lamu mā bayna aydīhim wa mā khalfahum, wa lā yuḥīṭūna bi-shay'im-min ‘ilmihī illā bimā shā‘, wasi‘a kursiyyuhus-samāwāti wal-arḍ, wa lā ya'ūduhū ḥifẓuhumā, wa huwal-‘aliyyul-‘aẓīm.",
       translation: "Allah! There is no deity except Him, the Ever-Living, the Sustainer of [all] existence. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is [presently] before them and what will be after them, and they encompass not a thing of His knowledge except for what He wills. His Kursi extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great.",
       reference: "Surah Al-Baqarah [2:255]",
@@ -29,7 +29,7 @@ const islamicDatabase = {
       surah: "Al-Baqarah",
       number: "2:286",
       title: "Soul's Burden & Relief",
-      arabic: "لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَا إِن نَّسِينَا أَوْ أَخْطَأْنَا",
+      arabic: "لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا ۚ لَهَا مَا كَسَبَتْ وَعَلَيْهَا مَا اكْتَسَبَتْ ۗ رَبَّنَا لَا تُؤَاخِذْنَا إِنْ نَسِينَا أَوْ أَخْطَأْنَا",
       transliteration: "Lā yukallifullāhu nafsan illā wus‘ahā, lahā mā kasabat wa ‘alayhā maktasabat, Rabbanā lā tu'ākhidhnā in-nasīnā aw akhṭa'nā...",
       translation: "Allah does not burden a soul beyond that it can bear. It will have [the consequence of] what [good] it has gained, and it will bear [the consequence of] what [evil] it has earned. Our Lord, do not impose blame upon us if we have forgotten or erred...",
       reference: "Surah Al-Baqarah [2:286]",
@@ -65,7 +65,7 @@ const islamicDatabase = {
       surah: "Ibrahim",
       number: "14:7",
       title: "Gratitude Multiplies Blessings",
-      arabic: "لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ ۖ وَلَئِن كَفَرْتُمْ إِنَّ عَذَابِي لَشَدِيدٌ",
+      arabic: "لَئِنْ شَكَرْتُمْ لَأَزِيدَنَّكُمْ ۖ وَلَئِنْ كَفَرْتُمْ إِنَّ عَذَابِي لَشَدِيدٌ",
       transliteration: "La-in shakartum la-azīdannakum wa la-in kafartum inna ‘adhābī lashadīd.",
       translation: "If you are grateful, I will surely increase you [in favor]; but if you deny, indeed, My punishment is severe.",
       reference: "Surah Ibrahim [14:7]",
@@ -99,11 +99,11 @@ const islamicDatabase = {
     {
       id: "dua-2",
       title: "Dua of Yunus A.S. (Relief from Distress)",
-      arabic: "لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبْحَٰنَكَ إِنِّى كُنتُ مِنَ ٱلظَّٰلِمِينَ",
+      arabic: "لَا إِلَهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّي كُنْتُ مِنَ الظَّالِمِينَ",
       transliteration: "Lā ilāha illā Anta subḥānaka innī kuntu minaz-ẓālimīn.",
       translation: "There is no deity except You; exalted are You. Indeed, I have been of the wrongdoers.",
       significance: "The Prophet (ﷺ) said: 'No Muslim ever prays to his Lord with these words for anything, but He answers his prayer.'",
-      reference: "Surah Al-Anbya [21:87], Sunan al-Tirmidhi [3505] (Sahih)",
+      reference: "Surah Al-Anbiya [21:87], Sunan al-Tirmidhi [3505] (Sahih)",
       category: "Relief"
     },
     {
@@ -149,7 +149,7 @@ const islamicDatabase = {
     {
       id: "dua-7",
       title: "Dua for Parents",
-      arabic: "رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
+      arabic: "رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
       transliteration: "Rabbir-ḥamhumā kamā rabbayānī ṣaghīrā.",
       translation: "My Lord, have mercy upon them as they brought me up [when I was] small.",
       significance: "Quranic command to pray for parents showing love, gratitude, and filial mercy.",
@@ -159,7 +159,7 @@ const islamicDatabase = {
     {
       id: "dua-8",
       title: "Dua for Knowledge",
-      arabic: "رَّبِّ زِدْنِي عِلْمًا",
+      arabic: "رَبِّ زِدْنِي عِلْمًا",
       transliteration: "Rabbi zidnī ‘ilmā.",
       translation: "My Lord, increase me in knowledge.",
       significance: "The only increase in worldly matters that Allah commanded the Prophet (ﷺ) to seek.",
@@ -195,7 +195,7 @@ const islamicDatabase = {
     {
       id: "hadith-4",
       title: "The Best of Character",
-      arabic: "إِنَّ مِنْ أَخْيَارِكُمْ أَحْسَنَكُمْ أَخْلاَقًا",
+      arabic: "إِنَّ مِنْ خِيَارِكُمْ أَحْسَنَكُمْ أَخْلَاقًا",
       translation: "The best among you are those who have the best manners and character.",
       reference: "Sahih al-Bukhari [3559], Sahih Muslim [2321]",
       category: "Character"
@@ -211,7 +211,7 @@ const islamicDatabase = {
     {
       id: "hadith-6",
       title: "The Similitude of Remembrance",
-      arabic: "مَثَلُ الَّذِي يَذْكُرُ رَبَّهُ وَالَّذِي لا يَذْكُرُ رَبَّهُ مَثَلُ الْحَيِّ وَالْمَيِّتِ",
+      arabic: "مَثَلُ الَّذِي يَذْكُرُ رَبَّهُ وَالَّذِي لَا يَذْكُرُ رَبَّهُ مَثَلُ الْحَيِّ وَالْمَيِّتِ",
       translation: "The comparison of the one who remembers his Lord and the one who does not remember his Lord is like that of the living and the dead.",
       reference: "Sahih al-Bukhari [6407]",
       category: "Sincerity"
@@ -219,7 +219,7 @@ const islamicDatabase = {
     {
       id: "hadith-7",
       title: "Hadith on Speech",
-      arabic: "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+      arabic: "مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
       translation: "Whoever believes in Allah and the Last Day should speak good things or remain silent.",
       reference: "Sahih al-Bukhari [6018], Sahih Muslim [47]",
       category: "Character"
@@ -230,7 +230,7 @@ const islamicDatabase = {
     {
       id: "calm-1",
       title: "Remembrance & Peace",
-      arabic: "الَّذِينَ آمَنُوا وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ اللَّهِ ۗ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
+      arabic: "الَّذِينَ آمَنُوا وَتَطْمَئِنُّ قُلُوبُهُمْ بِذِكْرِ اللَّهِ ۗ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
       transliteration: "Alladhīna āmanū wa taṭma'innu qulūbuhum bi-dhikrillāh. Alā bi-dhikrillāhi taṭma'innul-qulūb.",
       translation: "Those who have believed and whose hearts find rest in the remembrance of Allah. Unquestionably, by the remembrance of Allah do hearts find rest.",
       reference: "Surah Ar-Ra'd [13:28]",
@@ -250,7 +250,7 @@ const islamicDatabase = {
     {
       id: "calm-3",
       title: "Soothing Divine Mercy",
-      arabic: "قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَىٰ أَنفُسِهِمْ لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ ۚ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا",
+      arabic: "قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَىٰ أَنْفُسِهِمْ لَا تَقْنَطُوا مِنْ رَّحْمَةِ اللَّهِ ۚ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا",
       transliteration: "Qul yā ‘ibādiyalladhīna asrafū ‘alā anfusihim lā taqnaṭū mir-raḥmatillāh. Innallāha yaghfirudh-dhunūba jamī‘ā.",
       translation: "Say, 'O My servants who have transgressed against themselves [by sinning], do not despair of the mercy of Allah. Indeed, Allah forgives all sins. Indeed, it is He who is the Forgiving, the Merciful.'",
       reference: "Surah Az-Zumar [39:53]",
@@ -310,7 +310,7 @@ const islamicDatabase = {
     {
       id: "calm-9",
       title: "Refuse Grief & Fear",
-      arabic: "وَلَا تَهِنُوا وَلَا تَحْزَنُوا وَأَنتُمُ الْأَعْلَوْنَ إِن كُنتُم مُّؤْمِنِينَ",
+      arabic: "وَلَا تَهِنُوا وَلَا تَحْزَنُوا وَأَنْتُمُ الْأَعْلَوْنَ إِنْ كُنْتُمْ مُؤْمِنِينَ",
       transliteration: "Wa lā tahinū wa lā taḥzanū wa antumul-a‘lawna in kuntum-mu'minīn.",
       translation: "So do not weaken and do not grieve, and you will be superior if you are [true] believers.",
       reference: "Surah Al-Imran [3:139]",
@@ -330,7 +330,7 @@ const islamicDatabase = {
     {
       id: "calm-11",
       title: "Trial and Glad Tidings",
-      arabic: "وَلَنَبْلُوَنَّكُم بِشَيْءٍ مِّنَ الْخَوْفِ وَالْجُوعِ وَنَقْصٍ مِّنَ الْأَمْوَالِ وَالْأَنفُسِ وَالثَّمَرَاتِ ۗ وَبَشِّرِ الصَّابِرِينَ",
+      arabic: "وَلَنَبْلُوَنَّكُمْ بِشَيْءٍ مِنَ الْخَوْفِ وَالْجُوعِ وَنَقْصٍ مِنَ الْأَمْوَالِ وَالْأَنْفُسِ وَالثَّمَرَاتِ ۗ وَبَشِّرِ الصَّابِرِينَ",
       transliteration: "Wa lanabluwannakum bi-shay'im-minal-khawfi wal-jū‘i wa naqṣim-minal-amwāli wal-anfusi wath-themarāt, wa bashshiris-ṣābirīn.",
       translation: "And We will surely test you with something of fear and hunger and a loss of wealth and lives and fruits, but give good tidings to the patient,",
       reference: "Surah Al-Baqarah [2:155]",
@@ -340,7 +340,7 @@ const islamicDatabase = {
     {
       id: "calm-12",
       title: "Return to Allah",
-      arabic: "الَّذِينَ إِذَا أَصَابَتْهُم مُّصِيبَةٌ قَالُوا إِنَّا لِلَّهِ وَإِإِنَّا إِلَيْهِ رَاجِعُونَ",
+      arabic: "الَّذِينَ إِذَا أَصَابَتْهُمْ مُصِيبَةٌ قَالُوا إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ",
       transliteration: "Alladhīna idhā aṣābathum-muṣībatun qālū innā lillāhi wa innā ilayhi rāji‘ūn.",
       translation: "Who, when disaster strikes them, say, 'Indeed we belong to Allah, and indeed to Him we will return.'",
       reference: "Surah Al-Baqarah [2:156]",
@@ -420,7 +420,7 @@ const islamicDatabase = {
     {
       id: "calm-20",
       title: "Everything is Recorded",
-      arabic: "مَا أَصَابَ مِن مُّصِيبَةٍ فِي الْأَرْضِ وَلَا فِي أَنفُسِكُمْ إِلَّا فِي كِتَابٍ مِّن قَبْلِ أَن نَّبْرَأَهَا ۚ إِنَّ ذَٰلِكَ عَلَى اللَّهِ يَسِيرٌ",
+      arabic: "مَا أَصَابَ مِنْ مُصِيبَةٍ فِي الْأَرْضِ وَلَا فِي أَنْفُسِكُمْ إِلَّا فِي كِتَابٍ مِنْ قَبْلِ أَنْ نَبْرَأَهَا ۚ إِنَّ ذَٰلِكَ عَلَى اللَّهِ يَسِيرٌ",
       transliteration: "Mā aṣāba mim-muṣībatin fil-arḍi wa lā fī anfusikum illā fī kitābim-min qabli an-nabra'ahā, inna dhālika ‘alallāhi yasīr.",
       translation: "No disaster strikes upon the earth or among yourselves except that it is in a register before We bring it into being - indeed that, for Allah, is easy -",
       reference: "Surah Al-Hadid [57:22]",
@@ -523,11 +523,11 @@ const islamicDatabase = {
     {
       id: "reward-10",
       title: "Forgiveness like Foam of the Sea",
-      arabic: "أَسْتَغْفِرُ اللَّهَ الْعَظِيمَ الَّذِي لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ وَأَتُوبُ إِلَيْهِ",
-      transliteration: "Astaghfirullāhal-aẓīmalladhī lā ilāha illā Huwal-Ḥayyul-Qayyūmu wa atūbu ilayh.",
-      translation: "I seek the forgiveness of Allah the Almighty, whom there is no deity except Him, the Ever-Living, the Sustainer, and I repent to Him.",
+      arabic: "أَسْتَغْفِرُ اللَّهَ الَّذِي لَا إِلَهَ إِلَّا هُوَ الْحَيَّ الْقَيُّومَ وَأَتُوبُ إِلَيْهِ",
+      transliteration: "Astaghfirullāhal-laḏī lā ilāha illā Huwal-Ḥayyul-Qayyūmu wa atūbu ilayh.",
+      translation: "I seek the forgiveness of Allah, Whom there is no deity except Him, the Ever-Living, the Sustainer, and I repent to Him.",
       significance: "The Prophet (ﷺ) said: 'Whoever says this will be forgiven, even if he has run away from the battlefield.'",
-      reference: "Sunan Abi Dawud [1517], Tirmidhi [3577] (Sahih)",
+      reference: "Sunan Abi Dawud [1517] (Sahih)",
       category: "Forgiveness"
     },
     {
@@ -563,7 +563,7 @@ const islamicDatabase = {
     {
       id: "reward-14",
       title: "Paradise Made Mandatory",
-      arabic: "رَضِيتُ بِاللَّهِ رَبَّاً وَبِالإِسْلامِ دِيناً وَبِمُحَمَّدٍ رَسُولاً",
+      arabic: "رَضِيتُ بِاللَّهِ رَبًّا وَبِالْإِسْلَامِ دِينًا وَبِمُحَمَّدٍ رَسُولًا",
       transliteration: "Raḍītu billāhi Rabban wabil-Islāmi dīnan wabi-Muḥammadin rasūlā.",
       translation: "I am pleased with Allah as my Lord, with Islam as my religion, and with Muhammad (ﷺ) as my Messenger.",
       significance: "The Prophet (ﷺ) said: 'Whoever says this, Paradise becomes mandatory for him.'",
@@ -799,7 +799,7 @@ const islamicDatabase = {
     {
       id: "ref-2",
       title: "Reliance & Peace (Tawakkul)",
-      arabic: "وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ",
+      arabic: "وَمَنْ يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ",
       transliteration: "Wa may yatawakkal ‘alallāhi fahuwa ḥasbuh.",
       translation: "And whoever relies upon Allah - then He is sufficient for him.",
       significance: "Action Point: Plan and do your best in your tasks, but tie your heart to the Creator, not the outcome. Accept His decree with tranquility.",
@@ -819,7 +819,7 @@ const islamicDatabase = {
     {
       id: "ref-4",
       title: "Words that Build or Destroy",
-      arabic: "مَا يَلْفِظُ مِن قَوْلٍ إِلَّا لَدَيْهِ رَقِيبٌ عَتِيدٌ",
+      arabic: "مَا يَلْفِظُ مِنْ قَوْلٍ إِلَّا لَدَيْهِ رَقِيبٌ عَتِيدٌ",
       transliteration: "Mā yalfiẓu min qawlin illā ladayhi raqībun ‘atīd.",
       translation: "Man does not utter any word except that with him is an observer prepared [to record].",
       significance: "Action Point: Before speaking or posting, apply the filter: Is it true? Is it kind? Is it necessary? If not, remain silent.",
@@ -839,7 +839,7 @@ const islamicDatabase = {
     {
       id: "ref-6",
       title: "The Sound Heart (Qalbun Salim)",
-      arabic: "يَوْمَ لَا يَنفَعُ مَالٌ وَلَا بَنُونَ * إِلَّا مَنْ أَتَى اللَّهَ بِقَلْبٍ سَلِيمٍ",
+      arabic: "يَوْمَ لَا يَنْفَعُ مَالٌ وَلَا بَنُونَ * إِلَّا مَنْ أَتَى اللَّهَ بِقَلْبٍ سَلِيمٍ",
       transliteration: "Yawma lā yanfa‘u māluw-wa lā banūn. Illā man atallāha bi-qalbin salīm.",
       translation: "The Day when there will not benefit wealth or children. But only one who comes to Allah with a sound heart.",
       significance: "Action Point: Clear your heart of envy, hatred, and arrogance. Cleanse it nightly by forgiving everyone who wronged you before sleeping.",
@@ -849,7 +849,7 @@ const islamicDatabase = {
     {
       id: "ref-7",
       title: "Mindfulness & Protection (Taqwa)",
-      arabic: "يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنظُرْ نَفْسٌ مَّا قَدَّمَتْ لِغَدٍ",
+      arabic: "يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَلْتَنْظُرْ نَفْسٌ مَا قَدَّمَتْ لِغَدٍ",
       transliteration: "Yā ayyuhalladhīna āmanut-taqullāha waltanẓur nafsum-mā qaddamat lighad.",
       translation: "O you who have believed, fear Allah. And let every soul look to what it has put forth for tomorrow...",
       significance: "Action Point: Live in a state of awareness that Allah sees you. Avoid minor sins that slowly accumulate, and strive to leave a legacy of good deeds.",
@@ -863,7 +863,7 @@ const islamicDatabase = {
       {
         id: "am-1",
         title: "Ayah al-Kursi",
-        arabic: "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ",
+        arabic: "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ",
         transliteration: "Allāhu lā ilāha illā huwal-ḥayyul-qayyūm, lā ta'khudhuhū sinatuw-wa lā nawm, lahū mā fis-samāwāti wa mā fil-arḍ, man dhalladhī yashfa‘u ‘indahū illā bi-idhnih, ya‘lamu mā bayna aydīhim wa mā khalfahum, wa lā yuḥīṭūna bi-shay'im-min ‘ilmihī illā bimā shā‘, wasi‘a kursiyyuhus-samāwāti wal-arḍ, wa lā ya'ūduhū ḥifẓuhumā, wa huwal-‘aliyyul-‘aẓīm.",
         translation: "Allah! There is no deity except Him, the Ever-Living, the Sustainer of [all] existence. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is [presently] before them and what will be after them, and they encompass not a thing of His knowledge except for what He wills. His Kursi extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great.",
         repeat: 1,
@@ -884,7 +884,7 @@ const islamicDatabase = {
       {
         id: "am-3",
         title: "Declaration of Contentment",
-        arabic: "رَضِيتُ بِاللَّهِ رَبَّاً وَبِالإِسْلامِ دِيناً وَبِمُحَمَّدٍ رَسُولاً",
+        arabic: "رَضِيتُ بِاللَّهِ رَبًّا وَبِالْإِسْلَامِ دِينًا وَبِمُحَمَّدٍ رَسُولًا",
         transliteration: "Raḍītu billāhi Rabban wabil-Islāmi dīnan wabi-Muḥammadin rasūlā.",
         translation: "I am pleased with Allah as my Lord, with Islam as my religion, and with Muhammad (ﷺ) as my Messenger.",
         repeat: 3,
@@ -894,7 +894,7 @@ const islamicDatabase = {
       {
         id: "am-4",
         title: "The Three Protectors (Mu'awwidhat)",
-        arabic: "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ قُلْ هُوَ اللَّه أَحَدٌ ... قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ... قُل * أَعُوذُ بِرَبِّ النَّاسِ",
+        arabic: "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ قُلْ هُوَ اللَّهُ أَحَدٌ ... قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ... قُلْ أَعُوذُ بِرَبِّ النَّاسِ",
         transliteration: "Recite Surah Al-Ikhlas, Surah Al-Falaq, and Surah An-Nas in full.",
         translation: "Say, 'He is Allah, [who is] One...' & 'Say, 'I seek refuge in the Lord of the daybreak...' & 'Say, 'I seek refuge in the Lord of mankind...'",
         repeat: 3,
@@ -904,7 +904,7 @@ const islamicDatabase = {
       {
         id: "am-5",
         title: "Morning Greeting and Affirmation",
-        arabic: "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ وَالْحَمْدُ لِلَّهِ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذَا الْيَوْمِ وَخَيْرَ مَا بَعْدَهُ وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذَا الْيَوْمِ وَشَرِّ مَا بَعْدَهُ رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ",
+        arabic: "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ وَالْحَمْدُ لِلَّهِ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذَا الْيَوْمِ وَخَيْرَ مَا بَعْدَهُ وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذَا الْيَوْمِ وَشَرِّ مَا بَعْدَهُ رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ",
         transliteration: "Aṣbaḥnā wa aṣbaḥal-mulku lillāhi wal-ḥamdulillāhi, lā ilāha illallāhu waḥdahū lā sharīka lah, lahul-mulku wa lahul-ḥamdu wa Huwa ‘alā kulli shay'in qadīr. Rabbi as'aluka khayra mā fī hādhal-yawmi wa khayra mā ba‘dah, wa a‘ūdhu bika min sharri mā fī hādhal-yawmi wa sharri mā ba‘dah. Rabbi a‘ūdhu bika minal-kasali wa sū'il-kibar, Rabbi a‘ūdhu bika min ‘adhābin fin-nāri wa ‘adhābin fil-qabr.",
         translation: "We have reached the morning and at this very time all sovereignty belongs to Allah, and all praise is for Allah. There is no deity except Allah alone, without partner. To Him belongs dominion and to Him belongs praise, and He is competent over all things. My Lord, I ask You for the good of what is in this day and the good of what follows it, and I seek refuge in You from the evil of what is in this day and the evil of what follows it. My Lord, I seek refuge in You from laziness and senility. My Lord, I seek refuge in You from torment in the Fire and torment in the grave.",
         repeat: 1,
@@ -966,7 +966,7 @@ const islamicDatabase = {
       {
         id: "pm-1",
         title: "Ayah al-Kursi",
-        arabic: "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ",
+        arabic: "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ",
         transliteration: "Allāhu lā ilāha illā huwal-ḥayyul-qayyūm, lā ta'khudhuhū sinatuw-wa lā nawm, lahū mā fis-samāwāti wa mā fil-arḍ, man dhalladhī yashfa‘u ‘indahū illā bi-idhnih, ya‘lamu mā bayna aydīhim wa mā khalfahum, wa lā yuḥīṭūna bi-shay'im-min ‘ilmihī illā bimā shā‘, wasi‘a kursiyyuhus-samāwāti wal-arḍ, wa lā ya'ūduhū ḥifẓuhumā, wa huwal-‘aliyyul-‘aẓīm.",
         translation: "Allah! There is no deity except Him, the Ever-Living, the Sustainer of [all] existence. Neither drowsiness overtakes Him nor sleep. To Him belongs whatever is in the heavens and whatever is on the earth. Who is it that can intercede with Him except by His permission? He knows what is [presently] before them and what will be after them, and they encompass not a thing of His knowledge except for what He wills. His Kursi extends over the heavens and the earth, and their preservation tires Him not. And He is the Most High, the Most Great.",
         repeat: 1,
@@ -997,7 +997,7 @@ const islamicDatabase = {
       {
         id: "pm-4",
         title: "The Three Protectors (Mu'awwidhat)",
-        arabic: "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ قُلْ هُوَ اللَّهُ أَحَدٌ ... قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ... قُل * أَعُوذُ بِرَبِّ النَّاسِ",
+        arabic: "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ قُلْ هُوَ اللَّهُ أَحَدٌ ... قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ... قُلْ أَعُوذُ بِرَبِّ النَّاسِ",
         transliteration: "Recite Surah Al-Ikhlas, Surah Al-Falaq, and Surah An-Nas in full.",
         translation: "Say, 'He is Allah, [who is] One...' & 'Say, 'I seek refuge in the Lord of the daybreak...' & 'Say, 'I seek refuge in the Lord of mankind...'",
         repeat: 3,
@@ -1007,7 +1007,7 @@ const islamicDatabase = {
       {
         id: "pm-5",
         title: "Evening Greeting and Affirmation",
-        arabic: "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ وَالْحَمْدُ لِلَّهِ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذِهِ اللَّيْلَةِ وَخَيْرَ مَا بَعْدَهَا وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذِهِ اللَّيْلَةِ وَشَرِّ مَا بَعْدَهَا رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ",
+        arabic: "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ وَالْحَمْدُ لِلَّهِ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذِهِ اللَّيْلَةِ وَخَيْرَ مَا بَعْدَهَا وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذِهِ اللَّيْلَةِ وَشَرِّ مَا بَعْدَهَا رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ",
         transliteration: "Amsaynā wa amsal-mulku lillāhi wal-ḥamdulillāhi, lā ilāha illallāhu waḥdahū lā sharīka lah, lahul-mulku wa lahul-ḥamdu wa Huwa ‘alā kulli shay'in qadīr. Rabbi as'aluka khayra mā fī hādhihil-laylati wa khayra mā ba‘dahā, wa a‘ūdhu bika min sharri mā fī hādhihil-laylati wa sharri mā ba‘dahā. Rabbi a‘ūdhu bika minal-kasali wa sū'il-kibar, Rabbi a‘ūdhu bika min ‘adhābin fin-nāri wa ‘adhābin fil-qabr.",
         translation: "We have reached the evening and at this very time all sovereignty belongs to Allah, and all praise is for Allah. There is no deity except Allah alone, without partner. To Him belongs dominion and to Him belongs praise, and He is competent over all things. My Lord, I ask You for the good of what is in this night and the good of what follows it, and I seek refuge in You from the evil of what is in this night and the evil of what follows it. My Lord, I seek refuge in You from laziness and senility. My Lord, I seek refuge in You from torment in the Fire and torment in the grave.",
         repeat: 1,
@@ -1037,7 +1037,7 @@ const islamicDatabase = {
       {
         id: "pm-8",
         title: "Declaration of Contentment",
-        arabic: "رَضِيتُ بِاللَّهِ رَبَّاً وَبِالإِسْلامِ دِيناً وَبِمُحَمَّدٍ رَسُولاً",
+        arabic: "رَضِيتُ بِاللَّهِ رَبًّا وَبِالْإِسْلَامِ دِينًا وَبِمُحَمَّدٍ رَسُولًا",
         transliteration: "Raḍītu billāhi Rabban wabil-Islāmi dīnan wabi-Muḥammadin rasūlā.",
         translation: "I am pleased with Allah as my Lord, with Islam as my religion, and with Muhammad (ﷺ) as my Messenger.",
         repeat: 3,
@@ -1068,36 +1068,36 @@ const islamicDatabase = {
   },
 
   surahMulk: [
-    { v: 1, ar: "تَبَٰرَكَ ٱلَّذِى بِيَدِهِ ٱلْمُلْكُ وَهُوَ عَلَىٰ كُلِّ شَىْءٍ قَدِيرٌ", tr: "Tabārakal-ladhī biyadihil-mulku wa huwa ‘alā kulli shay'in qadīr.", en: "Blessed is He in whose hand is dominion, and He is over all things competent -" },
-    { v: 2, ar: "ٱلَّذِى خَلَقَ ٱلْمَوْتَ وَٱلْحَيَٰوةَ لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلًا ۚ وَهُوَ ٱلْعَزِيزُ ٱلْغَفُورُ", tr: "Alladhī khalaqal-mawta wal-ḥayāta liyabluwakum ayyukum aḥsanu ‘amalā, wa huwal-‘azīzul-ghafūr.", en: "[He] who created death and life to test you [as to] which of you is best in deed - and He is the Exalted in Might, the Forgiving -" },
-    { v: 3, ar: "ٱلَّذِى خَلَقَ سَبْعَ سَمَٰوَٰتٍ طِبَاقًا ۖ مَّا تَرَىٰ فِي خَلْقِ ٱلرَّحْمَٰنِ مِن تَفَٰوُتٍ ۖ فَٱرْجِعِ ٱلْبَصَرَ هَلْ تَرَىٰ مِن فُطُورٍ", tr: "Alladhī khalaqa sab‘a samāwātin ṭibāqā, mā tarā fī khalqir-Raḥmāni min tafāwut, farji‘il-baṣara hal tarā min fuṭūr.", en: "[And] who created seven heavens in layers. You do not see in the creation of the Most Merciful any inconsistency. So return [your] vision [to the sky]; do you see any breaks?" },
-    { v: 4, ar: "ثُمَّ ٱرْجِعِ ٱلْبَصَرَ كَرَّتَيْنِ يَنقَلِبْ إِلَيْكَ ٱلْبَصَرُ خَاسِئًا وَهُوَ حَسِيرٌ", tr: "Thummar-ji‘il-baṣara karratayni yanqalib ilaykal-baṣaru khāsi'aw-wa huwa ḥasīr.", en: "Then return [your] vision twice again. [Your] vision will return to you humbled while it is fatigued." },
-    { v: 5, ar: "وَلَقَدْ زَيَّنَّا ٱلسَّمَآءَ ٱلدُّنْيَا بِمَصَٰبِيحَ وَجَعَلْنَٰهَا رُجُومًا لِّلشَّيَٰطِينِ ۖ وَأَعْتَدْنَا لَهُمْ عَذَابَ ٱلسَّعِيرِ", tr: "Wa laqad zayyannas-samā'ad-dunyā bi-maṣābīḥa wa ja‘alnāhā rujūmal-lish-shayāṭīn, wa a‘tadnā lahum ‘adhābas-sa‘īr.", en: "And We have certainly beautified the nearest heaven with lamps and have made them throwing stones for the devils and have prepared for them the punishment of the Blaze." },
-    { v: 6, ar: "وَلِلَّذِينَ كَفَرُوا بِرَبِّهِمْ عَذَابُ جَهَنَّمَ ۖ وَبِئْسَ ٱلْمَصِيرُ", tr: "Wa lilladhīna kafarū bi-Rabbihim ‘adhābu jahannam, wa bi'sal-maṣīr.", en: "And for those who disbelieved in their Lord is the punishment of Hell, and wretched is the destination." },
-    { v: 7, ar: "إِذَآ أُلْقُوا فِيهَا سَمِعُوا لَهَا شَهِيقًا وَهِيَ تَفُورُ", tr: "Idhā ulqū fīhā sami‘ū lahā shahīqaw-wa hiya tafūr.", en: "When they are thrown into it, they hear from it a [inhaling] sighing while it boils up." },
-    { v: 8, ar: "تَكَادُ تَمَيَّزُ مِنَ ٱلْغَيْظِ ۖ كُلَّمَآ أُلْقِيَ فِيهَا فَوْجٌ سَأَلَهُمْ خَزَنَتُهَآ أَلَمْ يَأْتِكُمْ نَذِيرٌ", tr: "Takādu tamayyazu minal-ghayẓ, kullamā ulqiya fīhā fawjun sa'alahum khazanatuhā alam ya'tikum nadhīr.", en: "It almost bursts with rage. Every time a company is thrown into it, its keepers ask them, 'Did there not come to you a warner?'" },
-    { v: 9, ar: "قَالُوا بَلَىٰ قَدْ جَآءَنَا نَذِيرٌ فَكَذَّبْنَا وَقُلْنَا مَا نَزَّلَ ٱللَّهُ مِن شَىْءٍ إِنْ أَنتُمْ إِلَّا فِي ضَلَٰلٍ كَبِيرٍ", tr: "Qālū balā qad jā'anā nadhīrun fa-kadhdhabnā wa qulnā mā nazzalallāhu min shay'in in antum illā fī ḍalālin kabīr.", en: "They will say, 'Yes, a warner had come to us, but we denied and said, \"Allah has not sent down anything. You are not but in great error.\"'..." },
-    { v: 10, ar: "وَقَالُوا لَوْ كُنَّا نَسْمَعُ أَوْ نَعْقِلُ مَا كُنَّا فِي أَصْحَٰبِ ٱلسَّعِيرِ", tr: "Wa qālū law kunnā nasma‘u aw na‘qilu mā kunnā fī aṣḥābis-sa‘īr.", en: "And they will say, 'If only we had listened or reasoned, we would not be among the companions of the Blaze.'" },
-    { v: 11, ar: "فَٱعْتَرَفُوا بِذَنبِهِمْ فَسُحْقًا لِّأَصْحَٰبِ ٱلسَّعِيرِ", tr: "Fa‘tarafū bi-dhanbihim fasuḥqal-li-aṣḥābis-sa‘īr.", en: "And they will admit their sin, so [it is] ruin for the companions of the Blaze." },
-    { v: 12, ar: "إِنَّ ٱلَّذِينَ يَخْشَوْنَ رَبَّهُم بِٱلْغَيْبِ لَهُم مَّغْفِرَةٌ وَأَجْرٌ كَبِيرٌ", tr: "Innalladhīna yakhshawna Rabbahum bil-ghaybi lahum maghfiratuw-wa ajrun kabīr.", en: "Indeed, those who fear their Lord unseen will have forgiveness and great reward." },
-    { v: 13, ar: "وَأَسِرُّوا قَوْلَكُمْ أَوِ ٱجْهَرُوا بِهِۦ ۖ إِنَّهُۥ عَلِيمٌ بِذَاتِ ٱلصُّدُورِ", tr: "Wa asirrū qawlakum awijharū bih, innahū ‘alīmumbidhātis-ṣudūr.", en: "And conceal your speech or publicize it; indeed, He is Knowing of that within the breasts." },
-    { v: 14, ar: "أَلَا يَعْلَمُ مَنْ خَلَقَ وَهُوَ ٱللَّطِيفُ ٱلْخَبِيرُ", tr: "Alā ya‘lamu man khalaqa wa huwal-laṭīful-khabīr.", en: "Does He who created not know, while He is the Subtle, the Acquainted?" },
-    { v: 15, ar: "هُوَ ٱلَّذِى جَعَلَ لَكُمُ ٱلْأَرْضَ ذَلُولًا فَٱمْشُوا فِي مَنَاكِبِهَا وَكُلُوا مِن رِّزْقِهِۦ ۖ وَإِلَيْهِ ٱلنُّشُورُ", tr: "Huwal-ladhī ja‘ala lakumul-arḍa dhalūlan famshū fī manākibihā wa kulū mir-rizqih, wa ilayhin-nushūr.", en: "It is He who made the earth tame for you - so walk among its slopes and eat of His provision - and to Him is the resurrection." },
-    { v: 16, ar: "ءَأَمِنتُم مَّن فِي ٱلسَّمَآءِ أَن يَخْسِفَ بِكُمُ ٱلْأَرْضَ فَإِذَا هِيَ تَمُورُ", tr: "A-amintum man fis-samā'i ay-yakhsifa bikumul-arḍa fa-idhā hiya tamūr.", en: "Do you feel secure that He who is in the heaven would not cause the earth to swallow you and suddenly it would sway?" },
-    { v: 17, ar: "أَمْ أَمِنتُم مَّن فِي ٱلسَّمَآءِ أَن يُرْسِلَ عَلَيْكُمْ حَاصِبًا ۖ فَسَتَعْلَمُونَ كَيْفَ نَذِيرِ", tr: "Am amintum man fis-samā'i ay-yursila ‘alaykum ḥāṣibā, fasata‘lamūna kayfa nadhīr.", en: "Or do you feel secure that He who is in the heaven would not send against you a storm of stones? Then you would know how [severe] was My warning." },
-    { v: 18, ar: "wَلَقَدْ كَذَّبَ ٱلَّذِينَ مِن قَبْلِهِمْ فَكَيْفَ كَانَ نَكِيرِ", tr: "Wa laqad kadhdbahal-ladhīna min qablihim fakayfa kāna nakīr.", en: "And list, those before them denied, and how [terrible] was My rejection." },
-    { v: 19, ar: "أَوَلَمْ يَرَوْا إِلَى ٱلطَّيْرِ فَوْقَهُمْ صَٰفَّٰتٍ وَيَقْبِضْنَ ۚ مَا يُمْسِكُهُنَّ إِلَّا ٱلرَّحْمَٰنُ ۚ إِنَّهُۥ بِكُلِّ شَىْءٍ بِصِيرٌ", tr: "A-walam yaraw ilat-ṭayri fawqahum ṣāffātiw-wayaqbiḍn, mā yumsikuhunna illar-Raḥmān, innahū bikulli shay'imbasīr.", en: "Do they not see the birds above them with wings outspread and [sometimes] folded in? None holds them up except the Most Merciful. Indeed, He is, of all things, Seeing." },
-    { v: 20, ar: "أَمَّنْ هَٰذَا ٱلَّذِى هُوَ جُندٌ لَّكُمْ يَنصُرُكُم مِّن دُونِ ٱلرَّحْمَٰنِ ۚ إِنِ ٱلْكَافِرُونَ إِلَّا فِي غُرُورٍ", tr: "Am-man hādhalladhī huwajundul-lakum yanṣurukum min dūnir-Raḥmān, inil-kāfirūna illā fī ghurūr.", en: "Or who is it that could be an army for you to aid you other than the Most Merciful? The disbelievers are not but in delusion." },
-    { v: 21, ar: "أَمَّنْ هَٰذَا ٱلَّذِى يَرْزُقُكُمْ إِنْ أَمْسَكَ رِزْقَهُۥ ۚ بَل لَّجُّوا فِي عُتُوٍّ وَنُفُورٍ", tr: "Am-man hādhalladhī yarzuqukum in amsaka rizqah, bal-lajjū fī ‘utuwwiw-wanufūr.", en: "Or who is it that can provide for you if He should withhold His provision? But they have persisted in insolence and aversion." },
-    { v: 22, ar: "أَفَمَن يَمْشِى مُكِبًّا عَلَىٰ وَجْهِهِۦٓ أَهْدَىٰٓ أَمَّن يَمْشِى سَوِيًّا عَلَىٰ صِرَٰطٍ مُّسْتَقِيمٍ", tr: "A-famay-yamshī mukibban ‘alā wajhihī ahdā am-may-yamshī sawiyyan ‘alā ṣirāṭim-mustaqīm.", en: "Then is he who walks fallen on his face more guided or he who walks upright on a straight path?" },
-    { v: 23, ar: "قُلْ هُوَ ٱلَّذِىٓ أَنشَأَكُمْ وَجَعَلَ لَكُمُ ٱلسَّمْعَ وَٱلْأَبْصَٰرَ وَٱلْأَفْـِٔدَةَ ۖ قَلِيلًا مَّا تَشْكُرُونَ", tr: "Qul huwal-ladhī ansha'akum wa ja‘ala lakumus-sam‘a wal-abṣāra wal-af'idah, qalīlam-mā tashkurūn.", en: "Say, 'It is He who has produced you and made for you hearing and vision and hearts; little are you grateful.'" },
-    { v: 24, ar: "قُلْ هُوَ ٱلَّذِى ذَرَأَكُمْ فِي ٱلْأَرْضِ وَإِلَيْهِ تُحْشَرُونَ", tr: "Qul huwal-ladhī dhara'akum fil-arḍi wa ilayhi tuḥsharūn.", en: "Say, 'It is He who has multiplied you throughout the earth, and to Him you will be gathered.'" },
-    { v: 25, ar: "وَيَقُولُونَ مَتَىٰ هَٰذَا ٱلْوَعْدُ إِن كُنتُمْ صَٰدِقِينَ", tr: "Wa yaqūlūna matā hādhal-wa‘du in kuntum ṣādiqīn.", en: "And they say, 'When is this promise, if you should be truthful?'" },
-    { v: 26, ar: "قُلْ إِنَّمَا ٱلْعِلْمُ عِندَ ٱللَّهِ وَإِنَّمَآ أَنَا۠ نَذِيرٌ مُّبِينٌ", tr: "Qul innamal-‘ilmu ‘indallāhi wa innamā ana nadhīrum-mubīn.", en: "Say, 'The knowledge is only with Allah, and I am only a clear warner.'" },
-    { v: 27, ar: "فَلَمَّا رَأَوْهُ زُلْفَةً سِيٓـَٔتْ وُجُوهُ ٱلَّذِينَ كَفَرُوا وَقِيلَ هَٰذَا ٱلَّذِى كُنتُم بِهِۦ تَدَّعُونَ", tr: "Falammā ra'awhu zulfatan sī'at wujūhulladhī kafarū wa qīla hādhal-ladhī kuntum bihī tadda‘ūn.", en: "But when they see it approaching, the faces of those who disbelieved will be distressed, and it will be said, 'This is that which you used to call for.'" },
-    { v: 28, ar: "قُلْ أَرَٰءَيْتُمْ إِنْ أَهْلَكَنِىَ ٱللَّهُ وَمَن مَّعِىَ أَوْ رَحِمَنَا فَمَن يُجِيرُ ٱلْكَافِرِينَ مِنْ عَذَابٍ أَلِيمٍ", tr: "Qul ara'aytum in ahlakaniyallāhu wa mam-ma‘iya aw raḥimanā famay-yujīrul-kāfirīna min ‘adhābin alīm.", en: "Say, [O Muhammad], 'Have you considered: whether Allah should destroy me and those with me or have mercy upon us, who can protect the disbelievers from a painful punishment?'" },
-    { v: 29, ar: "قُلْ هُوَ ٱلرَّحْمَٰنُ ءَامَنَّا بِهِۦ وَعَلَيْهِ تَوَكَّلْنَا ۖ فَسَتَعْلَمُونَ مَنْ هُوَ فِي ضَلَٰلٍ مُّبِينٍ", tr: "Qul Huwar-Raḥmānu āmannā bihī wa ‘alayhi tawakkalnā, fasata‘lamūna man huwas fī ḍalālim-mubīn.", en: "Say, 'He is the Most Merciful; we have believed in Him, and upon Him we have relied. And you will know who it is that is in clear error.'" },
-    { v: 30, ar: "قُلْ أَرَٰءَيْتُمْ إِنْ أَصْبَحَ مَآؤُكُمْ غَوْرًا فَمَن يَأْتِيكُم بِمَآءٍ مَّعِينٍ", tr: "Qul ara'aytum in aṣbaḥa mā'ukum ghawran famay-ya'tīkum bimā'im-ma‘īn.", en: "Say, 'Have you considered: if your water was to become sunken [into the earth], then who could bring you flowing water?'" }
+    { v: 1, ar: "تَبَارَكَ الَّذِي بِيَدِهِ الْمُلْكُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ", tr: "Tabārakal-ladhī biyadihil-mulku wa huwa ‘alā kulli shay'in qadīr.", en: "Blessed is He in whose hand is dominion, and He is over all things competent -" },
+    { v: 2, ar: "الَّذِي خَلَقَ الْمَوْتَ وَالْحَيَاةَ لِيَبْلُوَكُمْ أَيُّكُمْ أَحْسَنُ عَمَلًا ۚ وَهُوَ الْعَزِيزُ الْغَفُورُ", tr: "Alladhī khalaqal-mawta wal-ḥayāta liyabluwakum ayyukum aḥsanu ‘amalā, wa huwal-‘azīzul-ghafūr.", en: "[He] who created death and life to test you [as to] which of you is best in deed - and He is the Exalted in Might, the Forgiving -" },
+    { v: 3, ar: "الَّذِي خَلَقَ سَبْعَ سَمَاوَاتٍ طِبَاقًا ۖ مَا تَرَىٰ فِي خَلْقِ الرَّحْمَٰنِ مِنْ تَفَاوُتٍ ۖ فَارْجِعِ الْبَصَرَ هَلْ تَرَىٰ مِنْ فُطُورٍ", tr: "Alladhī khalaqa sab‘a samāwātin ṭibāqā, mā tarā fī khalqir-Raḥmāni min tafāwut, farji‘il-baṣara hal tarā min fuṭūr.", en: "[And] who created seven heavens in layers. You do not see in the creation of the Most Merciful any inconsistency. So return [your] vision [to the sky]; do you see any breaks?" },
+    { v: 4, ar: "ثُمَّ ارْجِعِ الْبَصَرَ كَرَّتَيْنِ يَنْقَلِبْ إِلَيْكَ الْبَصَرُ خَاسِئًا وَهُوَ حَسِيرٌ", tr: "Thummar-ji‘il-baṣara karratayni yanqalib ilaykal-baṣaru khāsi'aw-wa huwa ḥasīr.", en: "Then return [your] vision twice again. [Your] vision will return to you humbled while it is fatigued." },
+    { v: 5, ar: "وَلَقَدْ زَيَّنَّا السَّمَاءَ الدُّنْيَا بِمَصَابِيحَ وَجَعَلْنَاهَا رُجُومًا لِلشَّيَاطِينِ ۖ وَأَعْتَدْنَا لَهُمْ عَذَابَ السَّعِيرِ", tr: "Wa laqad zayyannas-samā'ad-dunyā bi-maṣābīḥa wa ja‘alnāhā rujūmal-lish-shayāṭīn, wa a‘tadnā lahum ‘adhābas-sa‘īr.", en: "And We have certainly beautified the nearest heaven with lamps and have made them throwing stones for the devils and have prepared for them the punishment of the Blaze." },
+    { v: 6, ar: "وَلِلَّذِينَ كَفَرُوا بِرَبِّهِمْ عَذَابُ جَهَنَّمَ ۖ وَبِئْسَ الْمَصِيرُ", tr: "Wa lilladhīna kafarū bi-Rabbihim ‘adhābu jahannam, wa bi'sal-maṣīr.", en: "And for those who disbelieved in their Lord is the punishment of Hell, and wretched is the destination." },
+    { v: 7, ar: "إِذَا أُلْقُوا فِيهَا سَمِعُوا لَهَا شَهِيقًا وَهِيَ تَفُورُ", tr: "Idhā ulqū fīhā sami‘ū lahā shahīqaw-wa hiya tafūr.", en: "When they are thrown into it, they hear from it a [inhaling] sighing while it boils up." },
+    { v: 8, ar: "تَكَادُ تَمَيَّزُ مِنَ الْغَيْظِ ۖ كُلَّمَا أُلْقِيَ فِيهَا فَوْجٌ سَأَلَهُمْ خَزَنَتُهَا أَلَمْ يَأْتِكُمْ نَذِيرٌ", tr: "Takādu tamayyazu minal-ghayẓ, kullamā ulqiya fīhā fawjun sa'alahum khazanatuhā alam ya'tikum nadhīr.", en: "It almost bursts with rage. Every time a company is thrown into it, its keepers ask them, 'Did there not come to you a warner?'" },
+    { v: 9, ar: "قَالُوا بَلَىٰ قَدْ جَاءَنَا نَذِيرٌ فَكَذَّبْنَا وَقُلْنَا مَا نَزَّلَ اللَّهُ مِنْ شَيْءٍ إِنْ أَنْتُمْ إِلَّا فِي ضَلَالٍ كَبِيرٍ", tr: "Qālū balā qad jā'anā nadhīrun fa-kadhdhabnā wa qulnā mā nazzalallāhu min shay'in in antum illā fī ḍalālin kabīr.", en: "They will say, 'Yes, a warner had come to us, but we denied and said, \"Allah has not sent down anything. You are not but in great error.\"'..." },
+    { v: 10, ar: "وَقَالُوا لَوْ كُنَّا نَسْمَعُ أَوْ نَعْقِلُ مَا كُنَّا فِي أَصْحَابِ السَّعِيرِ", tr: "Wa qālū law kunnā nasma‘u aw na‘qilu mā kunnā fī aṣḥābis-sa‘īr.", en: "And they will say, 'If only we had listened or reasoned, we would not be among the companions of the Blaze.'" },
+    { v: 11, ar: "فَاعْتَرَفُوا بِذَنْبِهِمْ فَسُحْقًا لِأَصْحَابِ السَّعِيرِ", tr: "Fa‘tarafū bi-dhanbihim fasuḥqal-li-aṣḥābis-sa‘īr.", en: "And they will admit their sin, so [it is] ruin for the companions of the Blaze." },
+    { v: 12, ar: "إِنَّ الَّذِينَ يَخْشَوْنَ رَبَّهُمْ بِالْغَيْبِ لَهُمْ مَغْفِرَةٌ وَأَجْرٌ كَبِيرٌ", tr: "Innalladhīna yakhshawna Rabbahum bil-ghaybi lahum maghfiratuw-wa ajrun kabīr.", en: "Indeed, those who fear their Lord unseen will have forgiveness and great reward." },
+    { v: 13, ar: "وَأَسِرُّوا قَوْلَكُمْ أَوِ اجْهَرُوا بِهِ ۖ إِنَّهُ عَلِيمٌ بِذَاتِ الصُّدُورِ", tr: "Wa asirrū qawlakum awijharū bih, innahū ‘alīmumbidhātis-ṣudūr.", en: "And conceal your speech or publicize it; indeed, He is Knowing of that within the breasts." },
+    { v: 14, ar: "أَلَا يَعْلَمُ مَنْ خَلَقَ وَهُوَ اللَّطِيفُ الْخَبِيرُ", tr: "Alā ya‘lamu man khalaqa wa huwal-laṭīful-khabīr.", en: "Does He who created not know, while He is the Subtle, the Acquainted?" },
+    { v: 15, ar: "هُوَ الَّذِي جَعَلَ لَكُمُ الْأَرْضَ ذَلُولًا فَامْشُوا فِي مَنَاكِبِهَا وَكُلُوا مِنْ رِزْقِهِ ۖ وَإِلَيْهِ النُّشُورُ", tr: "Huwal-ladhī ja‘ala lakumul-arḍa dhalūlan famshū fī manākibihā wa kulū mir-rizqih, wa ilayhin-nushūr.", en: "It is He who made the earth tame for you - so walk among its slopes and eat of His provision - and to Him is the resurrection." },
+    { v: 16, ar: "أَأَمِنْتُمْ مَنْ فِي السَّمَاءِ أَنْ يَخْسِفَ بِكُمُ الْأَرْضَ فَإِذَا هِيَ تَمُورُ", tr: "A-amintum man fis-samā'i ay-yakhsifa bikumul-arḍa fa-idhā hiya tamūr.", en: "Do you feel secure that He who is in the heaven would not cause the earth to swallow you and suddenly it would sway?" },
+    { v: 17, ar: "أَمْ أَمِنْتُمْ مَنْ فِي السَّمَاءِ أَنْ يُرْسِلَ عَلَيْكُمْ حَاصِبًا ۖ فَسَتَعْلَمُونَ كَيْفَ نَذِيرِ", tr: "Am amintum man fis-samā'i ay-yursila ‘alaykum ḥāṣibā, fasata‘lamūna kayfa nadhīr.", en: "Or do you feel secure that He who is in the heaven would not send against you a storm of stones? Then you would know how [severe] was My warning." },
+    { v: 18, ar: "وَلَقَدْ كَذَّبَ الَّذِينَ مِنْ قَبْلِهِمْ فَكَيْفَ كَانَ نَكِيرِ", tr: "Wa laqad kadhdbahal-ladhīna min qablihim fakayfa kāna nakīr.", en: "And list, those before them denied, and how [terrible] was My rejection." },
+    { v: 19, ar: "أَوَلَمْ يَرَوْا إِلَى الطَّيْرِ فَوْقَهُمْ صَافَّاتٍ وَيَقْبِضْنَ ۚ مَا يُمْسِكُهُنَّ إِلَّا الرَّحْمَٰنُ ۚ إِنَّهُ بِكُلِّ شَيْءٍ بَصِيرٌ", tr: "A-walam yaraw ilat-ṭayri fawqahum ṣāffātiw-wayaqbiḍn, mā yumsikuhunna illar-Raḥmān, innahū bikulli shay'imbasīr.", en: "Do they not see the birds above them with wings outspread and [sometimes] folded in? None holds them up except the Most Merciful. Indeed, He is, of all things, Seeing." },
+    { v: 20, ar: "أَمَّنْ هَٰذَا الَّذِي هُوَ جُنْدٌ لَكُمْ يَنْصُرُكُمْ مِنْ دُونِ الرَّحْمَٰنِ ۚ إِنِ الْكَافِرُونَ إِلَّا فِي غُرُورٍ", tr: "Am-man hādhalladhī huwajundul-lakum yanṣurukum min dūnir-Raḥmān, inil-kāfirūna illā fī ghurūr.", en: "Or who is it that could be an army for you to aid you other than the Most Merciful? The disbelievers are not but in delusion." },
+    { v: 21, ar: "أَمَّنْ هَٰذَا الَّذِي يَرْزُقُكُمْ إِنْ أَمْسَكَ رِزْقَهُ ۚ بَلْ لَجُّوا فِي عُتُوٍّ وَنُفُورٍ", tr: "Am-man hādhalladhī yarzuqukum in amsaka rizqah, bal-lajjū fī ‘utuwwiw-wanufūr.", en: "Or who is it that can provide for you if He should withhold His provision? But they have persisted in insolence and aversion." },
+    { v: 22, ar: "أَفَمَنْ يَمْشِي مُكِبًّا عَلَىٰ وَجْهِهِ أَهْدَىٰ أَمَّنْ يَمْشِي سَوِيًّا عَلَىٰ صِرَاطٍ مُسْتَقِيمٍ", tr: "A-famay-yamshī mukibban ‘alā wajhihī ahdā am-may-yamshī sawiyyan ‘alā ṣirāṭim-mustaqīm.", en: "Then is he who walks fallen on his face more guided or he who walks upright on a straight path?" },
+    { v: 23, ar: "قُلْ هُوَ الَّذِي أَنْشَأَكُمْ وَجَعَلَ لَكُمُ السَّمْعَ وَالْأَبْصَارَ وَالْأَفْئِدَةَ ۚ قَلِيلًا مَا تَشْكُرُونَ", tr: "Qul huwal-ladhī ansha'akum wa ja‘ala lakumus-sam‘a wal-abṣāra wal-af'idah, qalīlam-mā tashkurūn.", en: "Say, 'It is He who has produced you and made for you hearing and vision and hearts; little are you grateful.'" },
+    { v: 24, ar: "قُلْ هُوَ الَّذِي ذَرَأَكُمْ فِي الْأَرْضِ وَإِلَيْهِ تُحْشَرُونَ", tr: "Qul huwal-ladhī dhara'akum fil-arḍi wa ilayhi tuḥsharūn.", en: "Say, 'It is He who has multiplied you throughout the earth, and to Him you will be gathered.'" },
+    { v: 25, ar: "وَيَقُولُونَ مَتَىٰ هَٰذَا الْوَعْدُ إِنْ كُنْتُمْ صَادِقِينَ", tr: "Wa yaqūlūna matā hādhal-wa‘du in kuntum ṣādiqīn.", en: "And they say, 'When is this promise, if you should be truthful?'" },
+    { v: 26, ar: "قُلْ إِنَّمَا الْعِلْمُ عِنْدَ اللَّهِ وَإِنَّمَا أَنَا نَذِيرٌ مُبِينٌ", tr: "Qul innamal-‘ilmu ‘indallāhi wa innamā ana nadhīrum-mubīn.", en: "Say, 'The knowledge is only with Allah, and I am only a clear warner.'" },
+    { v: 27, ar: "فَلَمَّا رَأَوْهُ زُلْفَةً سِيئَتْ وُجُوهُ الَّذِينَ كَفَرُوا وَقِيلَ هَٰذَا الَّذِي كُنْتُمْ بِهِ تَدَّعُونَ", tr: "Falammā ra'awhu zulfatan sī'at wujūhulladhī kafarū wa qīla hādhal-ladhī kuntum bihī tadda‘ūn.", en: "But when they see it approaching, the faces of those who disbelieved will be distressed, and it will be said, 'This is that which you used to call for.'" },
+    { v: 28, ar: "قُلْ أَرَأَيْتُمْ إِنْ أَهْلَكَنِيَ اللَّهُ وَمَنْ مَعِيَ أَوْ رَحِمَنَا فَمَنْ يُجِيرُ الْكَافِرِينَ مِنْ عَذَابٍ أَلِيمٍ", tr: "Qul ara'aytum in ahlakaniyallāhu wa mam-ma‘iya aw raḥimanā famay-yujīrul-kāfirīna min ‘adhābin alīm.", en: "Say, [O Muhammad], 'Have you considered: whether Allah should destroy me and those with me or have mercy upon us, who can protect the disbelievers from a painful punishment?'" },
+    { v: 29, ar: "قُلْ هُوَ الرَّحْمَٰنُ آمَنَّا بِهِ وَعَلَيْهِ تَوَكَّلْنَا ۖ فَسَتَعْلَمُونَ مَنْ هُوَ فِي ضَلَالٍ مُبِينٍ", tr: "Qul Huwar-Raḥmānu āmannā bihī wa ‘alayhi tawakkalnā, fasata‘lamūna man huwas fī ḍalālim-mubīn.", en: "Say, 'He is the Most Merciful; we have believed in Him, and upon Him we have relied. And you will know who it is that is in clear error.'" },
+    { v: 30, ar: "قُلْ أَرَأَيْتُمْ إِنْ أَصْبَحَ مَاؤُكُمْ غَوْرًا فَمَنْ يَأْتِيكُمْ بِمَاءٍ مَعِينٍ", tr: "Qul ara'aytum in aṣbaḥa mā'ukum ghawran famay-ya'tīkum bimā'im-ma‘īn.", en: "Say, 'Have you considered: if your water was to become sunken [into the earth], then who could bring you flowing water?'" }
   ],
 
   heartPrescriptions: {
@@ -1128,7 +1128,7 @@ const islamicDatabase = {
       state: "Anxiety & Worry (Al-Hamm)",
       remedy: {
         title: "Allah is Sufficient",
-        arabic: "الَّذِينَ آمَنُوا وَتَطْمَئِنُّ قُلُوبُهُم بِذِكْرِ اللَّهِ ۗ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
+        arabic: "الَّذِينَ آمَنُوا وَتَطْمَئِنُّ قُلُوبُهُمْ بِذِكْرِ اللَّهِ ۗ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
         translation: "Unquestionably, by the remembrance of Allah do hearts find rest.",
         reference: "Surah Ar-Ra'd [13:28]",
         audioUrl: "https://everyayah.com/data/Alafasy_128kbps/013028.mp3"
@@ -1197,7 +1197,7 @@ const islamicDatabase = {
       state: "Gratitude & Joy (As-Shukr)",
       remedy: {
         title: "More Blessing for Gratitude",
-        arabic: "لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ ۖ وَلَئِن كَفَرْتُمْ إِنَّ عَذَابِي لَشَدِيدٌ",
+        arabic: "لَئِنْ شَكَرْتُمْ لَأَزِيدَنَّكُمْ ۖ وَلَئِنْ كَفَرْتُمْ إِنَّ عَذَابِي لَشَدِيدٌ",
         translation: "If you are grateful, I will surely increase you [in favor]; but if you deny, indeed, My punishment is severe.",
         reference: "Surah Ibrahim [14:7]",
         audioUrl: "https://everyayah.com/data/Alafasy_128kbps/014007.mp3"
