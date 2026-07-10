@@ -19,6 +19,7 @@ document.addEventListener('DOMContentLoaded', () => {
   loadFloatingPlanes();
   setupGSAP();
   setupUIHandlers();
+  initAnalytics();
   animate();
 });
 
@@ -1444,4 +1445,301 @@ function initHeartCompanion() {
   
   // Initial render
   renderPrescription(activeState);
+}
+
+/* --- PRIVATE ADMIN ANALYTICS, PRESENCE & DEVICE TRACKING --- */
+function initAnalytics() {
+  const adminDashboard = document.getElementById('admin-dashboard');
+  const activeUsersCount = document.getElementById('active-users-count');
+  const totalVisitsCount = document.getElementById('total-visits-count');
+  const dbStatusLbl = document.getElementById('db-status-lbl');
+  const adminDeviceList = document.getElementById('admin-device-list');
+  
+  const toggleSetupBtn = document.getElementById('toggle-setup-btn');
+  const setupPanel = document.getElementById('setup-panel');
+  const firebaseConfigInput = document.getElementById('firebase-config-input');
+  
+  const saveConfigBtn = document.getElementById('save-config-btn');
+  const resetConfigBtn = document.getElementById('reset-config-btn');
+  
+  const closeDashboardBtn = document.getElementById('close-dashboard-btn');
+  const adminCloseBtn = document.getElementById('admin-close-btn');
+
+  if (!adminDashboard) return; // Prevent crashes if loaded in portals without GUI
+
+  // 1. Logo Click Counter for Easter Egg activation (5 clicks)
+  let logoClicks = 0;
+  let lastLogoClickTime = 0;
+  const navLogo = document.querySelector('.nav-logo');
+  if (navLogo) {
+    navLogo.addEventListener('click', (e) => {
+      const now = Date.now();
+      if (now - lastLogoClickTime > 2000) {
+        logoClicks = 0;
+      }
+      logoClicks++;
+      lastLogoClickTime = now;
+      
+      if (logoClicks >= 5) {
+        e.preventDefault();
+        logoClicks = 0;
+        window.location.hash = '#admin';
+      }
+    });
+  }
+
+  // 2. Hash Change Handler to toggle dashboard visibility
+  function checkHash() {
+    if (window.location.hash === '#admin') {
+      adminDashboard.classList.add('active');
+      SoundManager.playChime();
+    } else {
+      adminDashboard.classList.remove('active');
+    }
+  }
+  window.addEventListener('hashchange', checkHash);
+  checkHash(); // Run on initial load
+
+  // Close dashboard actions
+  const closeActions = [closeDashboardBtn, adminCloseBtn];
+  closeActions.forEach(btn => {
+    if (btn) {
+      btn.addEventListener('click', () => {
+        window.location.hash = '';
+        SoundManager.playTap();
+      });
+    }
+  });
+
+  // Setup panel toggle
+  if (toggleSetupBtn && setupPanel) {
+    toggleSetupBtn.addEventListener('click', () => {
+      setupPanel.classList.toggle('active');
+      SoundManager.playTap();
+    });
+  }
+
+  // Configuration Save
+  if (saveConfigBtn) {
+    saveConfigBtn.addEventListener('click', () => {
+      const rawVal = firebaseConfigInput.value.trim();
+      if (!rawVal) return;
+      try {
+        const parsed = JSON.parse(rawVal);
+        if (!parsed.databaseURL) {
+          alert("Error: Invalid Firebase Configuration. Missing 'databaseURL'.");
+          return;
+        }
+        localStorage.setItem('noor_firebase_config', JSON.stringify(parsed));
+        SoundManager.playChime();
+        alert("Configuration Saved Successfully! Reloading to establish sync...");
+        location.reload();
+      } catch (err) {
+        alert("Error parsing JSON configuration. Please ensure it is valid JSON.");
+      }
+    });
+  }
+
+  // Configuration Reset
+  if (resetConfigBtn) {
+    resetConfigBtn.addEventListener('click', () => {
+      if (confirm("Are you sure you want to reset and delete cloud database configurations? This will return the dashboard to local sandbox mode.")) {
+        localStorage.removeItem('noor_firebase_config');
+        SoundManager.playTap();
+        alert("Configuration reset. Reloading...");
+        location.reload();
+      }
+    });
+  }
+
+  // 3. Database Sync, Presence & User Agent Tracking
+  let firebaseConfig = null;
+  const localConfigRaw = localStorage.getItem('noor_firebase_config');
+  if (localConfigRaw) {
+    try {
+      firebaseConfig = JSON.parse(localConfigRaw);
+    } catch(e) {}
+  }
+  if (!firebaseConfig && window.islamicDatabase && window.islamicDatabase.firebaseConfig) {
+    firebaseConfig = window.islamicDatabase.firebaseConfig;
+  }
+
+  if (firebaseConfig) {
+    if (firebaseConfigInput) {
+      firebaseConfigInput.value = JSON.stringify(firebaseConfig, null, 2);
+    }
+
+    loadScript('https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js')
+      .then(() => loadScript('https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js'))
+      .then(() => {
+        if (!firebase.apps.length) {
+          firebase.initializeApp(firebaseConfig);
+        }
+        const db = firebase.database();
+        const sessionId = getSessionId();
+        const hasVisited = sessionStorage.getItem('noor_analytics_counted');
+        
+        if (!hasVisited) {
+          db.ref('stats/totalVisits').transaction((current) => {
+            return (current || 0) + 1;
+          });
+          sessionStorage.setItem('noor_analytics_counted', 'true');
+        }
+
+        const deviceData = getDeviceDetails();
+        const myPresenceRef = db.ref('presence/' + sessionId);
+        myPresenceRef.set({
+          lastActive: firebase.database.ServerValue.TIMESTAMP,
+          device: deviceData.model,
+          os: deviceData.os
+        });
+        myPresenceRef.onDisconnect().remove();
+
+        db.ref('stats/totalVisits').on('value', (snap) => {
+          if (totalVisitsCount) totalVisitsCount.textContent = snap.val() || 1;
+        });
+
+        db.ref('presence').on('value', (snap) => {
+          const count = snap.numChildren() || 1;
+          if (activeUsersCount) activeUsersCount.textContent = count;
+          
+          if (adminDeviceList) {
+            adminDeviceList.innerHTML = '';
+            let hasDevices = false;
+            snap.forEach((child) => {
+              const data = child.val();
+              const isMe = child.key === sessionId;
+              hasDevices = true;
+              
+              const item = document.createElement('div');
+              item.className = 'device-item';
+              item.innerHTML = `
+                <div style="display: flex; align-items: center; gap: 0.5rem;">
+                  <span style="font-size: 1.1rem;">${data.os === 'iOS' || data.os === 'Android' ? '📱' : '💻'}</span>
+                  <div>
+                    <div style="font-weight: 600; color: #ffffff;">${data.device || 'Unknown Device'}</div>
+                    <div style="font-size: 0.75rem; color: var(--color-text-muted);">${data.os || 'Unknown OS'} ${isMe ? '(You)' : ''}</div>
+                  </div>
+                </div>
+                <span style="font-size: 0.75rem; color: var(--color-emerald); background: rgba(16, 185, 129, 0.1); padding: 0.2rem 0.5rem; border-radius: 4px;">Active Now</span>
+              `;
+              adminDeviceList.appendChild(item);
+            });
+            
+            if (!hasDevices) {
+              adminDeviceList.innerHTML = '<div style="font-size: 0.85rem; color: var(--color-text-muted); text-align: center; padding: 1.5rem;">No active readers online.</div>';
+            }
+          }
+        });
+
+        if (dbStatusLbl) {
+          dbStatusLbl.className = 'status-indicator live';
+          dbStatusLbl.innerHTML = '<span>● Sync Mode (Cloud)</span>';
+        }
+      })
+      .catch((err) => {
+        console.error("Firebase load error: ", err);
+        runSandboxMode();
+      });
+  } else {
+    runSandboxMode();
+  }
+
+  function runSandboxMode() {
+    let localVisits = localStorage.getItem('noor_local_visits');
+    const hasVisited = sessionStorage.getItem('noor_local_counted');
+    
+    if (!localVisits) {
+      localVisits = 0;
+    } else {
+      localVisits = parseInt(localVisits);
+    }
+
+    if (!hasVisited) {
+      localVisits += 1;
+      localStorage.setItem('noor_local_visits', localVisits);
+      sessionStorage.setItem('noor_local_counted', 'true');
+    }
+
+    if (totalVisitsCount) totalVisitsCount.textContent = localVisits || 1;
+    if (activeUsersCount) activeUsersCount.textContent = "1 (You)";
+    
+    if (dbStatusLbl) {
+      dbStatusLbl.className = 'status-indicator sandbox';
+      dbStatusLbl.innerHTML = '<span>● Sandbox Mode (Local)</span>';
+    }
+
+    if (adminDeviceList) {
+      const deviceData = getDeviceDetails();
+      adminDeviceList.innerHTML = `
+        <div class="device-item">
+          <div style="display: flex; align-items: center; gap: 0.5rem;">
+            <span style="font-size: 1.1rem;">${deviceData.os === 'iOS' || deviceData.os === 'Android' ? '📱' : '💻'}</span>
+            <div>
+              <div style="font-weight: 600; color: #ffffff;">${deviceData.model}</div>
+              <div style="font-size: 0.75rem; color: var(--color-text-muted);">${deviceData.os} OS (You)</div>
+            </div>
+          </div>
+          <span style="font-size: 0.75rem; color: var(--color-emerald); background: rgba(16, 185, 129, 0.1); padding: 0.2rem 0.5rem; border-radius: 4px;">Active Now</span>
+        </div>
+      `;
+    }
+  }
+
+  function getDeviceDetails() {
+    const ua = navigator.userAgent;
+    let os = 'Unknown OS';
+    let model = 'Unknown Device';
+
+    if (/Windows/i.test(ua)) {
+      os = 'Windows';
+      model = 'Windows PC';
+    } else if (/Macintosh/i.test(ua)) {
+      os = 'macOS';
+      model = 'Mac';
+    } else if (/Linux/i.test(ua) && !/Android/i.test(ua)) {
+      os = 'Linux';
+      model = 'Linux PC';
+    } else if (/Android/i.test(ua)) {
+      os = 'Android';
+      const androidMatch = ua.match(/Android\s+[^;]+;\s*([^;)]+)/);
+      if (androidMatch && androidMatch[1]) {
+        model = androidMatch[1].trim();
+        if (model.startsWith('SM-')) {
+          model = 'Samsung (' + model + ')';
+        } else if (model.startsWith('Pixel')) {
+          model = 'Google ' + model;
+        }
+      } else {
+        model = 'Android Device';
+      }
+    } else if (/iPhone/i.test(ua)) {
+      os = 'iOS';
+      model = 'iPhone';
+    } else if (/iPad/i.test(ua)) {
+      os = 'iOS';
+      model = 'iPad';
+    }
+
+    return { os, model };
+  }
+
+  function loadScript(url) {
+    return new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.src = url;
+      script.onload = resolve;
+      script.onerror = reject;
+      document.head.appendChild(script);
+    });
+  }
+
+  function getSessionId() {
+    let sid = sessionStorage.getItem('noor_session_id');
+    if (!sid) {
+      sid = 'session_' + Math.random().toString(36).substring(2, 15) + Date.now().toString(36);
+      sessionStorage.setItem('noor_session_id', sid);
+    }
+    return sid;
+  }
 }

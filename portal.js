@@ -16,6 +16,7 @@ document.addEventListener('DOMContentLoaded', () => {
   createParticles();
   createCentralMoon();
   setupUIHandlers();
+  initAnalytics();
   animate();
 });
 
@@ -944,5 +945,108 @@ function updateAudioBtnState(id) {
   } else {
     audioBtn.classList.remove('playing');
     audioBtn.innerHTML = 'Listen Recitation';
+  }
+}
+
+/* --- PRIVATE ANALYTICS PRESENCE TRACKER --- */
+function initAnalytics() {
+  let firebaseConfig = null;
+  const localConfigRaw = localStorage.getItem('noor_firebase_config');
+  if (localConfigRaw) {
+    try {
+      firebaseConfig = JSON.parse(localConfigRaw);
+    } catch(e) {}
+  }
+  if (!firebaseConfig && window.islamicDatabase && window.islamicDatabase.firebaseConfig) {
+    firebaseConfig = window.islamicDatabase.firebaseConfig;
+  }
+
+  if (firebaseConfig) {
+    loadScript('https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js')
+      .then(() => loadScript('https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js'))
+      .then(() => {
+        if (!firebase.apps.length) {
+          firebase.initializeApp(firebaseConfig);
+        }
+        const db = firebase.database();
+        const sessionId = getSessionId();
+        const hasVisited = sessionStorage.getItem('noor_analytics_counted');
+        
+        if (!hasVisited) {
+          db.ref('stats/totalVisits').transaction((current) => {
+            return (current || 0) + 1;
+          });
+          sessionStorage.setItem('noor_analytics_counted', 'true');
+        }
+
+        const deviceData = getDeviceDetails();
+        const myPresenceRef = db.ref('presence/' + sessionId);
+        myPresenceRef.set({
+          lastActive: firebase.database.ServerValue.TIMESTAMP,
+          device: deviceData.model,
+          os: deviceData.os
+        });
+        myPresenceRef.onDisconnect().remove();
+      })
+      .catch((err) => {
+        console.error("Firebase load error in portal: ", err);
+      });
+  }
+
+  function getDeviceDetails() {
+    const ua = navigator.userAgent;
+    let os = 'Unknown OS';
+    let model = 'Unknown Device';
+
+    if (/Windows/i.test(ua)) {
+      os = 'Windows';
+      model = 'Windows PC';
+    } else if (/Macintosh/i.test(ua)) {
+      os = 'macOS';
+      model = 'Mac';
+    } else if (/Linux/i.test(ua) && !/Android/i.test(ua)) {
+      os = 'Linux';
+      model = 'Linux PC';
+    } else if (/Android/i.test(ua)) {
+      os = 'Android';
+      const androidMatch = ua.match(/Android\s+[^;]+;\s*([^;)]+)/);
+      if (androidMatch && androidMatch[1]) {
+        model = androidMatch[1].trim();
+        if (model.startsWith('SM-')) {
+          model = 'Samsung (' + model + ')';
+        } else if (model.startsWith('Pixel')) {
+          model = 'Google ' + model;
+        }
+      } else {
+        model = 'Android Device';
+      }
+    } else if (/iPhone/i.test(ua)) {
+      os = 'iOS';
+      model = 'iPhone';
+    } else if (/iPad/i.test(ua)) {
+      os = 'iOS';
+      model = 'iPad';
+    }
+
+    return { os, model };
+  }
+
+  function loadScript(url) {
+    return new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      script.src = url;
+      script.onload = resolve;
+      script.onerror = reject;
+      document.head.appendChild(script);
+    });
+  }
+
+  function getSessionId() {
+    let sid = sessionStorage.getItem('noor_session_id');
+    if (!sid) {
+      sid = 'session_' + Math.random().toString(36).substring(2, 15) + Date.now().toString(36);
+      sessionStorage.setItem('noor_session_id', sid);
+    }
+    return sid;
   }
 }

@@ -357,6 +357,81 @@
     <span class="portal-btn-text">Enter 3D Portal</span>
   </a>
 
+  <!-- Hidden Admin Analytics Dashboard (Activated via #admin or clicking logo 5x) -->
+  <div id="admin-dashboard" class="admin-dashboard-overlay">
+    <div class="admin-dashboard-card glass-panel">
+      <div class="admin-header">
+        <h3 class="admin-title">
+          🕌 NOOR Analytics
+          <span class="admin-title-badge">Private</span>
+        </h3>
+        <button id="admin-close-btn" class="close-btn" style="top: 2rem; right: 2rem;" title="Close Dashboard">
+          <svg style="width: 20px; height: 20px;" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="admin-stats-grid">
+        <div class="admin-stat-card">
+          <span class="admin-stat-label">Active Readers Right Now</span>
+          <div class="admin-stat-value">
+            <span class="pulse-indicator"></span>
+            <span id="active-users-count">1</span>
+          </div>
+        </div>
+        <div class="admin-stat-card">
+          <span class="admin-stat-label">Total Lifetime Journeys</span>
+          <div class="admin-stat-value" id="total-visits-count">1</div>
+        </div>
+      </div>
+
+      <!-- Real-Time Devices List Panel -->
+      <div style="margin-top: 1.5rem; margin-bottom: 2rem;">
+        <h4 style="font-family: var(--font-title); font-size: 1.1rem; color: var(--color-gold); margin-bottom: 0.8rem; letter-spacing: 0.5px;">Active Readers Device Log</h4>
+        <div id="admin-device-list" style="max-height: 180px; overflow-y: auto; background: rgba(255, 255, 255, 0.01); border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; padding: 0.5rem;">
+          <div style="font-size: 0.85rem; color: var(--color-text-muted); text-align: center; padding: 1.5rem;">No other readers online right now.</div>
+        </div>
+      </div>
+
+      <div class="admin-status-bar">
+        <div id="db-status-lbl" class="status-indicator sandbox">
+          <span>● Sandbox Mode (Local)</span>
+        </div>
+        <button id="toggle-setup-btn" class="admin-setup-trigger">Setup Cloud Sync</button>
+      </div>
+
+      <!-- Setup Panel -->
+      <div id="setup-panel" class="admin-setup-panel">
+        <h4 class="admin-setup-title">Firebase Realtime Sync Setup</h4>
+        <div class="admin-setup-desc">
+          Follow these steps to enable global real-time visitor tracking:
+          <ol>
+            <li>Go to <a href="https://console.firebase.google.com/" target="_blank" style="color: var(--color-gold); text-decoration: underline;">Firebase Console</a> and create a free project.</li>
+            <li>Enable <strong>Realtime Database</strong> under the Build menu.</li>
+            <li>In Database Rules, set read and write to <code>true</code> (temporary) or apply presence rules.</li>
+            <li>Register a Web App in Project Settings, copy the <code>firebaseConfig</code> object, and paste it below.</li>
+          </ol>
+        </div>
+        <textarea id="firebase-config-input" class="admin-textarea" placeholder='{
+  "apiKey": "AIzaSy...",
+  "authDomain": "...",
+  "databaseURL": "...",
+  "projectId": "...",
+  "storageBucket": "...",
+  "messagingSenderId": "...",
+  "appId": "..."
+}'></textarea>
+        <div class="admin-actions">
+          <button id="save-config-btn" class="admin-btn admin-btn-save">Save & Sync</button>
+          <button id="reset-config-btn" class="admin-btn admin-btn-cancel">Reset to Local</button>
+        </div>
+      </div>
+
+      <button id="close-dashboard-btn" class="admin-btn-close">Return to Journey</button>
+    </div>
+  </div>
+
   <!-- Core Script Libraries via CDNs -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
